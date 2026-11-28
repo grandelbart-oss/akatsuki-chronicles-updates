@@ -56,3 +56,12 @@ dialog{width:min(490px,calc(100% - 30px));max-height:calc(100dvh - 24px);padding
 .party img.duo{height:clamp(196px,23.7vw,349px);margin-bottom:calc(-.284*clamp(196px,23.7vw,349px));margin-right:calc(-.577*clamp(196px,23.7vw,349px))}
 @media(max-width:760px){.party img.duo{height:clamp(230px,47vw,300px);margin-bottom:calc(-.34*clamp(230px,47vw,300px));margin-right:calc(-.577*clamp(230px,47vw,300px))}}
 @media(max-width:450px){.party img.duo{height:clamp(190px,56vw,250px);margin-bottom:calc(-.40*clamp(190px,56vw,250px));margin-right:calc(-.577*clamp(190px,56vw,250px))}}
+
+/* Spieltitel aus dem Hauptmenue; ausschliesslich Titel und Downloadgruppe. */
+.hero h1 .game-title-art{display:block;width:min(100%,clamp(360px,37vw,510px));height:auto;margin-left:-14px;max-width:calc(100% + 14px)}
+.hero .platform-switch{width:min(100%,244px);gap:8px}
+.hero .platform-switch button{flex:1 1 0;min-width:0;width:auto;padding:0 10px;height:44px}
+.hero .download-unit{display:flex;flex-direction:column;align-items:center;flex:0 0 auto;width:min(100%,244px);gap:4px}
+.hero .download-unit .btn{width:100%;min-height:44px;padding:10px 16px;border-radius:999px;font-size:1rem;line-height:1.25}
+.hero .download-size{font-size:.8rem;line-height:1.35;color:#d4c8b5;font-variant-numeric:tabular-nums}
+@media(max-width:760px){.hero h1 .game-title-art{width:min(100%,440px);margin-left:-9px;max-width:calc(100% + 9px)}}
