@@ -2,43 +2,33 @@
 
 [Spielseite mit Download, Roadmap und Bugreport](https://akatsuki-chronicles.de/)
 
-## Android · R12
+## Android · Basis R16 mit Spielupdate R20
 
-**[AkatsukiChronicles.apk herunterladen](https://akatsuki-download.smxn-vs-lobby.workers.dev/nac-android-r12-content-20261123/AkatsukiChronicles.apk)** · **72,67 MB** (72.671.825 Bytes), Android 7 oder neuer und ARM64.
+**[AkatsukiChronicles.apk herunterladen](https://akatsuki-download.smxn-vs-lobby.workers.dev/nac-android-r16-content-20261127/AkatsukiChronicles.apk)** · **72,74 MB** (72.742.147 Bytes), Android 7 oder neuer und ARM64.
 
-1. Lade die APK vollständig herunter. Tippe sie in „Dateien/Downloads“ an und installiere sie; falls nötig, erlaube die Installation aus dieser Quelle.
-2. Öffne die App. Beim ersten Start lädt sie automatisch **4,62 GB Spieldaten** (4.622.261.492 Bytes). Verwende dafür möglichst WLAN. Der Download lässt sich pausieren und fortsetzen.
-3. Nach dem vollständigen Download und der Dateiprüfung startet das Spiel. Danach kannst du auch offline spielen.
+1. Lade die APK vollständig herunter. Tippe sie in „Dateien/Downloads“ an und installiere sie; falls nötig, erlaube die Installation aus dieser Quelle. Eine vorhandene App nicht vorher deinstallieren, einfach drüber installieren.
+2. Öffne die App. Beim ersten Start lädt sie automatisch **5,78 GB Spieldaten** (5.782.550.808 Bytes). Verwende dafür möglichst WLAN. Der Download lässt sich pausieren und fortsetzen.
+3. Danach lädst du im Hauptmenü mit „Update laden“ das neueste Spielupdate und startest das Spiel einmal neu.
 
-Die Bilder behalten ihre bisherige Auflösung und Qualität. Die kleine APK enthält den Start und den Downloader; die vollständigen Spieldaten werden einmal separat geladen.
+SHA-256 der APK: `892d098b0b9741973d225c2dee52de5f8c4eadcd64952e0d69f350f5ae05d9e5`.
 
-Installiere die neue APK über eine vorhandene App und deinstalliere sie vorher nicht. Die Übernahme älterer Spielstände ist noch nicht auf einem physischen Android-Gerät geprüft; ein neuer Spielstart kann nötig sein. Weitere passende Updates werden im Hauptmenü angeboten.
+## PC · Basis R16 mit Spielupdate R20
 
-SHA-256 der APK: `5a33ce90cabf37b89e289eedb7d424003b0a72306ece5c2daf127574eabf4222`.
+**[Vollständige Windows-Fassung herunterladen](https://akatsuki-download.smxn-vs-lobby.workers.dev/nac-pc-20261127-151538/AkatsukiChronicles_PC.zip)** · **5,83 GB** (5.826.970.433 Bytes), Windows 10/11 mit 64 Bit.
 
-Die bisherigen Basis-Downloads vom [10.11.2026](https://akatsuki-download.smxn-vs-lobby.workers.dev/nac-android-20261110-204351/AkatsukiChronicles.apk) und [08.11.2026](https://akatsuki-download.smxn-vs-lobby.workers.dev/nac-android-20261108-113924/AkatsukiChronicles.apk) bleiben erhalten. Ein GitHub-Konto ist für den Download nicht erforderlich. Spieldaten und Manifest werden von der App verwaltet und nicht von Hand installiert.
-
-## PC · R12
-
-**[Vollständige Windows-Fassung herunterladen](https://akatsuki-download.smxn-vs-lobby.workers.dev/nac-pc-20261124-083548/AkatsukiChronicles_PC.zip)** · **4,67 GB** (4.669.611.259 Bytes), Windows 10/11 mit 64 Bit.
-
-Entpacke die ZIP vollständig in einen neuen Ordner und starte `AkatsukiChronicles.exe`. Lass die enthaltenen Dateien zusammen. Die vollständigen R12-Spieldaten liegen bereits bei; ein zusätzlicher Spieldownload ist nicht erforderlich. Bei jedem Start wird die beigefügte Inhaltsdatei geprüft. Die Prüfung kann etwas dauern; danach ist das Spiel auch offline nutzbar. Bildauflösung, Texturen und Mipmaps bleiben erhalten.
+Entpacke die ZIP vollständig in einen neuen Ordner und starte `AkatsukiChronicles.exe`. Lass die enthaltenen Dateien zusammen. Die vollständigen R16-Spieldaten liegen bei. Das neueste Spielupdate lädst du im Hauptmenü mit „Update laden“.
 
 [PC-Installationshinweise auf der Website](https://akatsuki-chronicles.de/?platform=pc#pc-installation)
 
-SHA-256 der ZIP: `1a3685653dfc9b4094314feefc95c7d7e9acff1b3e5da28a45a838228ff0b328`.
+SHA-256 der ZIP: `18700b44d257309d6eb10ec5364e5c64ca84d72388f9b19dd4d5e65670b4086d`.
 
-Frühere PC-Downloads bleiben erreichbar: [10.11.2026](https://akatsuki-download.smxn-vs-lobby.workers.dev/nac-pc-20261110-204351/AkatsukiChronicles_PC.zip) und [16.11.2026](https://akatsuki-download.smxn-vs-lobby.workers.dev/nac-pc-20261116-152839/AkatsukiChronicles_PC.zip). Die alten Releases bleiben verfügbar. Spielupdates für die neue R12-Inhaltsbasis sind mit älteren Basisinstallationen nicht kompatibel; dafür zuerst die oben verlinkte R12-Fassung installieren.
+## Spielupdate R20 für die R16-Basis
 
-## Spielupdates für die R12-Basis
+Aktuell ist das kumulative Spielupdate **R20** (336,7 MB, [Versionshinweise](https://github.com/grandelbart-oss/akatsuki-chronicles-updates/releases/tag/nac-android-r16-content-20261127-r20)). Android und PC mit derselben R16-Basis verwenden denselben Patch. Er wird im Hauptmenü mit „Update laden“ geladen; danach das Spiel vollständig schließen und neu starten.
 
-Die Website zeigt ein passendes veröffentlichtes Spielupdate zusätzlich zum Basisstand an. Die APK, die PC-ZIP und die vollständigen Spieldaten bleiben R12. Ein kumulatives Update wird im Hauptmenü mit „Update laden“ geladen; danach das Spiel vollständig schließen und neu starten. Android und PC mit derselben R12-Inhaltsbasis verwenden denselben Patch. Die Website nennt dessen tatsächliche Größe und verlinkt die zugehörigen Versionshinweise.
+Frühere Basis-Downloads bleiben erreichbar: Android [R12](https://akatsuki-download.smxn-vs-lobby.workers.dev/nac-android-r12-content-20261123/AkatsukiChronicles.apk), [10.11.2026](https://akatsuki-download.smxn-vs-lobby.workers.dev/nac-android-20261110-204351/AkatsukiChronicles.apk); PC [R12](https://akatsuki-download.smxn-vs-lobby.workers.dev/nac-pc-20261124-083548/AkatsukiChronicles_PC.zip), [10.11.2026](https://akatsuki-download.smxn-vs-lobby.workers.dev/nac-pc-20261110-204351/AkatsukiChronicles_PC.zip). Ein GitHub-Konto ist für den Download nicht erforderlich.
 
-## Bisherige lokale Prüfungen der Android-R12-Auslieferung
-
-APK-Struktur und Signatur sowie der vollständige Inhalt wurden lokal geprüft. Die Downloadprüfungen decken Erstdownload, Pause/Fortsetzen, abweichende Serverantworten, ungültige Signaturen und Prüfsummen sowie einen echten fortgesetzten Transfer jenseits von 4 GiB ab. Der vollständige Spielinhalt wurde bis zum Hauptmenü geladen und anhand tatsächlicher Texturen geprüft. Auch der Start mit bereits geprüften Daten ohne erneuten Download wurde kontrolliert.
-
-**Der Test auf einem physischen Android-Gerät steht noch aus.** Die lokale Prüfung ist keine vollständige Spielabnahme. Bei einer Fehlermeldung bitte die Plattform, den Stand aus dem Hauptmenü und den Ablauf nennen.
+Bei einer Fehlermeldung bitte die Plattform, den Stand aus dem Hauptmenü und den Ablauf im [Bugreport](https://akatsuki-chronicles.de/#bugreport) nennen.
 
 ## Website-Daten
 

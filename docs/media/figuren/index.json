@@ -2,68 +2,152 @@
   {
     "category": "Bosskämpfe",
     "title": "Naruto und der Neunschwänzige",
-    "src": "media/figuren/boss-naruto-fuchs.webp",
-    "caption": "Kapitel 9: Naruto verliert die Kontrolle, der Fuchs bricht aus ihm heraus."
+    "caption": "Kapitel 9: Das rote Chakra frisst Narutos Haut, aus ihm wird der Fuchs, weit größer als jeder Mensch.",
+    "src": "media/figuren/boss-naruto-fuchs-1208.webp"
+  },
+  {
+    "category": "Bosskämpfe",
+    "title": "Bijūdama des Fuchses",
+    "caption": "Kapitel 9: Der Neunschwänzige feuert seine Bijūdama auf Pain.",
+    "src": "media/figuren/boss-naruto-fuchs-bijudama-1208.webp"
   },
   {
     "category": "Bosskämpfe",
     "title": "Yugito im Chakramantel",
-    "src": "media/figuren/boss-yugito-1.webp",
-    "caption": "Kapitel 4: Yugito Nii hüllt sich in den blauen Mantel des Zweischwänzigen."
+    "caption": "Kapitel 4: Blaue Flammen schlagen aus Yugitos Haut, in den Kanälen von Kumo.",
+    "src": "media/figuren/boss-yugito-mantel-1208.webp"
   },
   {
     "category": "Bosskämpfe",
-    "title": "Matatabi erwacht",
-    "src": "media/figuren/boss-yugito-2.webp",
-    "caption": "Kapitel 4: Aus Yugito wird Matatabi, die Katze aus blauen Flammen."
+    "title": "Matatabi bricht hervor",
+    "caption": "Kapitel 4: Die blauen Flammen wachsen über die Kanaldecke hinaus.",
+    "src": "media/figuren/boss-yugito-ausbruch-1208.webp"
   },
   {
     "category": "Bosskämpfe",
-    "title": "Killer B und Gyūki",
-    "src": "media/figuren/boss-killer-b-gyuki.webp",
-    "caption": "Kapitel 8: Killer B ruft den Achtschwänzigen in echter Riesengröße."
+    "title": "Matatabi",
+    "caption": "Kapitel 4: Aus Yugito wird Matatabi, die Katze aus blauen Flammen, in voller Größe.",
+    "src": "media/figuren/boss-matatabi-1208.webp"
   },
   {
     "category": "Bosskämpfe",
-    "title": "Gaaras Sandwall",
-    "src": "media/figuren/boss-gaara-sand.webp",
-    "caption": "Kapitel 2: Der Sand der Wüste türmt sich zu einer Mauer um Gaara."
+    "title": "Gaaras Sandmauer",
+    "caption": "Kapitel 2: Der Sand der Wüste türmt sich um Gaara zu einer Mauer.",
+    "src": "media/figuren/boss-gaara-sand-1208.webp"
+  },
+  {
+    "category": "Bosskämpfe",
+    "title": "Suna Shigure",
+    "caption": "Kapitel 2: Gaara lässt einen Sandregen auf die Gruppe niedergehen.",
+    "src": "media/figuren/boss-gaara-shigure-1208.webp"
   },
   {
     "category": "Bosskämpfe",
     "title": "Orochimaru",
-    "src": "media/figuren/boss-orochimaru.webp",
-    "caption": "Kapitel 3: Orochimaru streift seine Hülle ab und kämpft weiter."
+    "caption": "Kapitel 3: Aus seinem Rachen schiebt sich ein zweiter Orochimaru, unverletzt.",
+    "src": "media/figuren/boss-orochimaru-1208.webp"
+  },
+  {
+    "category": "Bosskämpfe",
+    "title": "Kisame gegen Orochimaru",
+    "caption": "Kapitel 3: Suikōdan no Jutsu, der Wasserhai schlägt bei Orochimaru ein.",
+    "src": "media/figuren/boss-orochimaru-kisame-1208.webp"
   },
   {
     "category": "Bosskämpfe",
     "title": "Rōshi und Son Gokū",
-    "src": "media/figuren/boss-roshi-son.webp",
-    "caption": "Kapitel 5: Lava rinnt über Rōshis Arme, dann steht der Vierschwänzige da."
+    "caption": "Kapitel 5: Am Bergschrein wächst die Lava über Rōshi hinaus zum Vierschwänzigen.",
+    "src": "media/figuren/boss-roshi-son-1208.webp"
+  },
+  {
+    "category": "Bosskämpfe",
+    "title": "Son Gokūs Lava",
+    "caption": "Kapitel 5: Yōton: Shakugaryūgan no Jutsu.",
+    "src": "media/figuren/boss-son-goku-lava-1208.webp"
   },
   {
     "category": "Bosskämpfe",
     "title": "Han und Kokuō",
-    "src": "media/figuren/boss-han-kokuo.webp",
-    "caption": "Dampf zischt aus Hans Rüstung, der Fünfschwänzige tritt hervor."
+    "caption": "Der Fünfschwänzige tritt im Regen auf der Hochwiese hervor.",
+    "src": "media/figuren/boss-han-kokuo-1208.webp"
+  },
+  {
+    "category": "Bosskämpfe",
+    "title": "Samehada gegen Kokuō",
+    "caption": "Kisames Samehada reißt eine Wunde und frisst Chakra.",
+    "src": "media/figuren/boss-kokuo-samehada-1208.webp"
   },
   {
     "category": "Bosskämpfe",
     "title": "Utakata und Saiken",
-    "src": "media/figuren/boss-utakata-saiken.webp",
-    "caption": "Seifenblasen färben das Chakra blau, die weiße Schnecke erwacht."
+    "caption": "Die Blasen fließen zusammen zu einer riesigen weißen Schnecke mit sechs Schwänzen.",
+    "src": "media/figuren/boss-utakata-saiken-1208.webp"
   },
   {
     "category": "Bosskämpfe",
-    "title": "Fū und Chōmei",
-    "src": "media/figuren/boss-fuu-chomei.webp",
-    "caption": "Das Chakra des Siebenschwänzigen bricht als Flügel aus Fūs Rücken."
+    "title": "Saikens Ätzschleim",
+    "caption": "Hiru Banshō: Bōka no Jutsu im Sumpf.",
+    "src": "media/figuren/boss-saiken-1208.webp"
   },
   {
     "category": "Bosskämpfe",
     "title": "Yagura und Isobu",
-    "src": "media/figuren/boss-yagura-isobu.webp",
-    "caption": "Isobu in der aktuellen Schildkrötenform; Aufnahme über die echten Kampf- und Angriffsabläufe."
+    "caption": "Wo Yagura stand, hebt sich eine riesige Schildkröte mit stachligem Panzer aus dem See.",
+    "src": "media/figuren/boss-yagura-isobu-1208.webp"
+  },
+  {
+    "category": "Bosskämpfe",
+    "title": "Isobus Korallen",
+    "caption": "Isobu setzt Sangoshō ein.",
+    "src": "media/figuren/boss-isobu-1208.webp"
+  },
+  {
+    "category": "Bosskämpfe",
+    "title": "Fū und Chōmei",
+    "caption": "An den Wasserfällen schwebt ein riesiger blauer Nashornkäfer mit sechs Flügeln: Chōmei.",
+    "src": "media/figuren/boss-fuu-chomei-1208.webp"
+  },
+  {
+    "category": "Bosskämpfe",
+    "title": "Chōmeis Bijūdama",
+    "caption": "Der Siebenschwänzige sammelt die schwarze Kugel.",
+    "src": "media/figuren/boss-chomei-bijudama-1208.webp"
+  },
+  {
+    "category": "Bosskämpfe",
+    "title": "Killer B im Mantel",
+    "caption": "Kapitel 8: Rotes Chakra bricht aus Killer B, ein Mantel mit Hörnern.",
+    "src": "media/figuren/boss-killer-b-1208.webp"
+  },
+  {
+    "category": "Bosskämpfe",
+    "title": "Gyūki",
+    "caption": "Kapitel 8: Killer B wird zum Achtschwänzigen, Taka steht ihm gegenüber.",
+    "src": "media/figuren/boss-gyuki-1208.webp"
+  },
+  {
+    "category": "Bosskämpfe",
+    "title": "Kabuto im Sennin-Modus",
+    "caption": "Kapitel 11: Sasuke steht dir zur Seite, aus Kabutos Umhang gleiten die Schlangen.",
+    "src": "media/figuren/kampf-kabuto-sennin-1208.webp"
+  },
+  {
+    "category": "Bosskämpfe",
+    "title": "Itachi aus dem Sarg",
+    "caption": "Kapitel 11: Ein Sarg bricht aus dem Stein, Itachi tritt als Edo Tensei heraus.",
+    "src": "media/figuren/kampf-kabuto-sarg-1208.webp"
+  },
+  {
+    "category": "Bosskämpfe",
+    "title": "Die Große Schlange",
+    "caption": "Kapitel 11: Die Große Schlange windet sich aus der Erde, größer als jedes Haus am Fluss.",
+    "src": "media/figuren/kampf-kabuto-schlange-1208.webp"
+  },
+  {
+    "category": "Bosskämpfe",
+    "title": "Deidara mischt mit",
+    "caption": "Kapitel 11: Noch ein Sarg. Deidara steigt heraus: Jeder Kampf ist Kunst.",
+    "src": "media/figuren/kampf-kabuto-deidara-1208.webp"
   },
   {
     "category": "Bosskämpfe",
@@ -88,36 +172,6 @@
     "title": "Kankurō und Karasu",
     "src": "media/figuren/boss-kankuro.webp",
     "caption": "Kapitel 2: Kankurō stellt sich den Akatsuki mit seinen Puppen in den Weg."
-  },
-  {
-    "category": "Bosskämpfe",
-    "title": "Kabuto im Sennin-Modus",
-    "src": "media/figuren/kampf-kabuto-1.webp",
-    "caption": "Sasuke steht dir zur Seite, aus Kabutos Umhang gleiten die weißen Schlangen. Neuer Kampf in Kapitel 11, kommt mit dem nächsten Update."
-  },
-  {
-    "category": "Bosskämpfe",
-    "title": "Die Riesenschlange",
-    "src": "media/figuren/kampf-kabuto-2.webp",
-    "caption": "Sasuke fällt aus, Itachi kämpft als Edo Tensei an deiner Seite. Aus der Erde windet sich die Riesenschlange. Neuer Kampf in Kapitel 11, kommt mit dem nächsten Update."
-  },
-  {
-    "category": "Bosskämpfe",
-    "title": "Noch mehr Särge",
-    "src": "media/figuren/kampf-kabuto-3.webp",
-    "caption": "Kabuto hat noch mehr Särge vorbereitet. Neuer Kampf in Kapitel 11, kommt mit dem nächsten Update."
-  },
-  {
-    "category": "Bosskämpfe",
-    "title": "Kakuzu aus dem Sarg",
-    "src": "media/figuren/kampf-kabuto-4.webp",
-    "caption": "Kakuzu kehrt als Edo Tensei zurück und fragt zuerst, wer ihn bezahlt. Neuer Kampf in Kapitel 11, kommt mit dem nächsten Update."
-  },
-  {
-    "category": "Bosskämpfe",
-    "title": "Deidara mischt mit",
-    "src": "media/figuren/kampf-kabuto-5.webp",
-    "caption": "Zum Schluss steigt Deidara aus dem Sarg: Jeder Kampf ist Kunst. Neuer Kampf in Kapitel 11, kommt mit dem nächsten Update."
   },
   {
     "category": "Weltkarten",
@@ -182,8 +236,8 @@
   {
     "category": "Spielszenen",
     "title": "Konohas Markt",
-    "src": "media/figuren/szene-dorf-markt.webp",
-    "caption": "Händler mit Öffnungszeiten, Tagespreisen und Ichiraku Ramen."
+    "caption": "Am Platz bei Ichiraku: Bewohner mit eigenem Tagesablauf, Händler mit Öffnungszeiten.",
+    "src": "media/figuren/welt-konoha-markt-1208.webp"
   },
   {
     "category": "Spielszenen",
@@ -194,8 +248,8 @@
   {
     "category": "Spielszenen",
     "title": "Sunagakure",
-    "src": "media/figuren/szene-dorf-suna.webp",
-    "caption": "Gassen aus Lehm unter Sonnensegeln. 14 Dörfer und Städte."
+    "caption": "Händlergasse unter Sonnensegeln. 14 Dörfer und Städte.",
+    "src": "media/figuren/welt-suna-1208.webp"
   },
   {
     "category": "Spielszenen",
@@ -242,8 +296,8 @@
   {
     "category": "Spielszenen",
     "title": "Izakaya in Konoha",
-    "src": "media/figuren/szene-raum-kneipe.webp",
-    "caption": "Über 20 Innenräume: Gaststuben, Teehäuser, Läden und Badehäuser."
+    "caption": "Über 20 Innenräume: Gaststuben, Teehäuser, Läden und Badehäuser.",
+    "src": "media/figuren/welt-izakaya-1208.webp"
   },
   {
     "category": "Spielszenen",
@@ -266,8 +320,8 @@
   {
     "category": "Spielszenen",
     "title": "Badehaus",
-    "src": "media/figuren/szene-raum-bad.webp",
-    "caption": "Baden, schlafen, lesen: Dienste statt nur Ware."
+    "caption": "Baden, schlafen, lesen: Dienste statt nur Ware.",
+    "src": "media/figuren/welt-badehaus-1208.webp"
   },
   {
     "category": "Spielszenen",
@@ -298,12 +352,6 @@
     "title": "Kampf im Wald",
     "src": "media/figuren/szene-kampf-wald.webp",
     "caption": "Über 200 Techniken mit eigenem Bild und Klang."
-  },
-  {
-    "category": "Spielszenen",
-    "title": "Zufallsbegegnung",
-    "src": "media/figuren/szene-kampf-reaktion.webp",
-    "caption": "Wegelagerer greifen an. Wer, warum und wann wird neu ausgewürfelt."
   },
   {
     "category": "Spielszenen",
@@ -344,14 +392,14 @@
   {
     "category": "Spielszenen",
     "title": "Regen",
-    "src": "media/figuren/szene-wetter-regen.webp",
-    "caption": "Jedes Land hat sein eigenes Wetter."
+    "caption": "Jedes Land hat sein eigenes Wetter. Hirsche ziehen über das Grasland.",
+    "src": "media/figuren/welt-regen-1208.webp"
   },
   {
     "category": "Spielszenen",
-    "title": "Dünen",
-    "src": "media/figuren/szene-wueste.webp",
-    "caption": "Im Land des Windes wandert der Sand."
+    "title": "Sandsturm",
+    "caption": "Im Land des Windes kommst du im Sandsturm nur langsam voran, und der Durst wächst doppelt so schnell.",
+    "src": "media/figuren/welt-sandsturm-1208.webp"
   },
   {
     "category": "Spielszenen",
@@ -362,8 +410,8 @@
   {
     "category": "Spielszenen",
     "title": "Strand",
-    "src": "media/figuren/szene-strand.webp",
-    "caption": "Küsten im Land des Feuers mit eigenen Fundstellen."
+    "caption": "Küsten im Land des Feuers mit eigenen Fundstellen.",
+    "src": "media/figuren/welt-strand-1208.webp"
   },
   {
     "category": "Spielszenen",
@@ -390,6 +438,36 @@
     "caption": "Beim Suchen beißt nicht nur Fisch an: Truhen bringen Schätze."
   },
   {
+    "category": "Spielszenen",
+    "title": "Konoha am Abend",
+    "caption": "Nach Feierabend füllt sich der Markt.",
+    "src": "media/figuren/welt-konoha-abend-1208.webp"
+  },
+  {
+    "category": "Spielszenen",
+    "title": "Takigakure",
+    "caption": "Gasse über den Bächen im Land der Wasserfälle.",
+    "src": "media/figuren/welt-taki-1208.webp"
+  },
+  {
+    "category": "Spielszenen",
+    "title": "Tanzaku-Viertel",
+    "caption": "Händlerkarren und Gäste mitten im Herbstlaub.",
+    "src": "media/figuren/welt-tanzaku-1208.webp"
+  },
+  {
+    "category": "Spielszenen",
+    "title": "Herbstteich",
+    "caption": "Affen und Füchse am Teich im Hain.",
+    "src": "media/figuren/welt-angelteich-1208.webp"
+  },
+  {
+    "category": "Spielszenen",
+    "title": "Seeufer",
+    "caption": "Am See im Land des Feuers.",
+    "src": "media/figuren/welt-see-1208.webp"
+  },
+  {
     "category": "Natur",
     "title": "Tiere in Wald und Dorf",
     "src": "media/figuren/natur-tiere.webp",
@@ -411,7 +489,7 @@
     "category": "Natur",
     "title": "Fische zum Angeln",
     "src": "media/figuren/natur-fische.webp",
-    "caption": "21 Fischarten in Süß- und Salzwasser."
+    "caption": "22 Fischarten in Süß- und Salzwasser."
   },
   {
     "category": "HD-Sprites",
@@ -435,220 +513,58 @@
     "category": "Akatsuki",
     "title": "Akatsuki",
     "src": "media/figuren/akatsuki.webp",
-    "caption": "Ausgewählte aktuelle Spielposen; Taka und Pains Körper gesondert."
+    "caption": "Die Mitglieder im Wolkenmantel, wie sie im Kampf stehen. Alle im selben Maßstab wie im Spiel, alle Mäntel im selben Schwarz."
   },
   {
     "category": "Akatsuki",
     "title": "Taka im Wolkenmantel",
     "src": "media/figuren/taka.webp",
-    "caption": "Ausgewählte Originalposen: Sasuke, Karin, Jūgo und Suigetsu."
+    "caption": "Sasuke, Karin, Jūgo und Suigetsu im Akatsuki-Mantel, im Spielmaßstab."
   },
   {
     "category": "Bijū & Geister",
-    "title": "Jinchūriki und ihre Bijū · 1–3",
+    "title": "Jinchūriki und ihre Bijū · 2–4",
     "src": "media/figuren/biju-1.webp",
-    "caption": "Träger und Bijū stehen auf gleicher Höhe im Größenvergleich. Über „Bild auswählen“ kannst du auch die Einzelposen und Originalbögen öffnen.",
-    "originals": [
-      {
-        "title": "Shukaku · Einzelpose",
-        "src": "media/figuren/original-biju_shukaku.webp"
-      },
-      {
-        "title": "Matatabi · Einzelpose",
-        "src": "media/figuren/original-biju_matatabi.webp"
-      },
-      {
-        "title": "Isobu · Einzelpose",
-        "src": "media/figuren/original-biju_isobu.webp"
-      },
-      {
-        "title": "Shukaku · Originalbogen",
-        "src": "media/figuren/original-shukaku-bogen.webp"
-      },
-      {
-        "title": "Matatabi · Originalbogen",
-        "src": "media/figuren/original-matatabi-bogen.webp"
-      },
-      {
-        "title": "Isobu · Originalbogen",
-        "src": "media/figuren/original-isobu-bogen.webp"
-      }
-    ],
+    "caption": "Yugito und Matatabi, Yagura und Isobu, Rōshi und Son Gokū. Mensch und Bijū im selben Maßstab wie im Kampf.",
     "comparison": true
   },
   {
     "category": "Bijū & Geister",
-    "title": "Jinchūriki und ihre Bijū · 4–6",
+    "title": "Jinchūriki und ihre Bijū · 5–7",
     "src": "media/figuren/biju-2.webp",
-    "caption": "Träger und Bijū stehen auf gleicher Höhe im Größenvergleich. Über „Bild auswählen“ kannst du auch die Einzelposen und Originalbögen öffnen.",
-    "originals": [
-      {
-        "title": "Son Gokū · Einzelpose",
-        "src": "media/figuren/original-biju_son_goku.webp"
-      },
-      {
-        "title": "Kokuō · Einzelpose",
-        "src": "media/figuren/original-biju_kokuo.webp"
-      },
-      {
-        "title": "Saiken · Einzelpose",
-        "src": "media/figuren/original-biju_saiken.webp"
-      },
-      {
-        "title": "Son Gokū · Originalbogen",
-        "src": "media/figuren/original-son_goku-bogen.webp"
-      },
-      {
-        "title": "Kokuō · Originalbogen",
-        "src": "media/figuren/original-kokuo-bogen.webp"
-      },
-      {
-        "title": "Saiken · Originalbogen",
-        "src": "media/figuren/original-saiken-bogen.webp"
-      }
-    ],
+    "caption": "Han und Kokuō, Utakata und Saiken, Fū und Chōmei. Mensch und Bijū im selben Maßstab wie im Kampf.",
     "comparison": true
   },
   {
     "category": "Bijū & Geister",
-    "title": "Jinchūriki und ihre Bijū · 7–9",
+    "title": "Jinchūriki und ihre Bijū · 8–9",
     "src": "media/figuren/biju-3.webp",
-    "caption": "Träger und Bijū stehen auf gleicher Höhe im Größenvergleich. Über „Bild auswählen“ kannst du auch die Einzelposen und Originalbögen öffnen.",
-    "originals": [
-      {
-        "title": "Chōmei · Einzelpose",
-        "src": "media/figuren/original-biju_chomei.webp"
-      },
-      {
-        "title": "Gyūki · Einzelpose",
-        "src": "media/figuren/original-biju_gyuki.webp"
-      },
-      {
-        "title": "Kurama · Einzelpose",
-        "src": "media/figuren/original-biju_kurama.webp"
-      },
-      {
-        "title": "Chōmei · Originalbogen",
-        "src": "media/figuren/original-chomei-bogen.webp"
-      },
-      {
-        "title": "Gyūki · Originalbogen",
-        "src": "media/figuren/original-gyuki-bogen.webp"
-      },
-      {
-        "title": "Kurama · Originalbogen",
-        "src": "media/figuren/original-kurama-bogen.webp"
-      }
-    ],
+    "caption": "Killer B und Gyūki, Naruto und Kurama. Mensch und Bijū im selben Maßstab wie im Kampf.",
     "comparison": true
   },
   {
     "category": "Bijū & Geister",
     "title": "Chakra der Jinchūriki",
     "src": "media/figuren/biju-maentel.webp",
-    "caption": "Zwischenstufen aus der Kampfdarstellung des Spiels: Schutzsand, Mäntel und elementares Chakra, aus den heutigen Kampfbildern zusammengestellt.",
-    "originals": [
-      {
-        "title": "Gaara · Sandschild · Kampfansicht",
-        "src": "media/figuren/original-gaara_k2_desert_0.webp"
-      },
-      {
-        "title": "Yugito · Chakra-Mantel · Kampfansicht",
-        "src": "media/figuren/original-yugito_k4_0.webp"
-      },
-      {
-        "title": "Yagura · Isobus Chakra · Kampfansicht",
-        "src": "media/figuren/original-yagura_0.webp"
-      },
-      {
-        "title": "Rōshi · Lavamantel · Kampfansicht",
-        "src": "media/figuren/original-roshi_k5_0.webp"
-      },
-      {
-        "title": "Han · Dampfrüstung · Kampfansicht",
-        "src": "media/figuren/original-han_0.webp"
-      },
-      {
-        "title": "Utakata · Saikens Chakra · Kampfansicht",
-        "src": "media/figuren/original-utakata_0.webp"
-      },
-      {
-        "title": "Fū · Chakra-Mantel · Kampfansicht",
-        "src": "media/figuren/original-fuu_0.webp"
-      },
-      {
-        "title": "Killer B · Chakra-Mantel · Kampfansicht",
-        "src": "media/figuren/original-killer_b_k8_0.webp"
-      }
-    ]
+    "caption": "Die Jinchūriki in ihrem Chakra-Mantel, wie sie im Kampf erscheinen."
   },
   {
     "category": "Bijū & Geister",
     "title": "Verwandlungen im Kampf",
     "src": "media/figuren/biju-wechsel.webp",
-    "caption": "Yugitos Katzenhaltung, Narutos Sechs- und Achtschwanzform und Gyūki haben eigene Kampfbilder.",
-    "originals": [
-      {
-        "title": "Yugito · Katzenhaltung",
-        "src": "media/figuren/original-yugito_katze.webp"
-      },
-      {
-        "title": "Naruto · Sechsschwanzform",
-        "src": "media/figuren/original-naruto-sechsschweif.webp"
-      },
-      {
-        "title": "Naruto · Acht-Schwanz-Phase (Kurama-Bogen)",
-        "src": "media/figuren/original-biju_kurama.webp"
-      },
-      {
-        "title": "Gyūki · Schwarze Flammen · Kampfansicht",
-        "src": "media/figuren/original-killer_b_k8_2.webp"
-      },
-      {
-        "title": "Yugito · Matatabis Feuer · Kampfansicht",
-        "src": "media/figuren/original-yugito_k4_1.webp"
-      },
-      {
-        "title": "Kurama · Originalbogen",
-        "src": "media/figuren/original-kurama-bogen.webp"
-      }
-    ]
+    "caption": "Matatabis Feuer, Sechs und Acht Schwänze und Gyūki in schwarzen Flammen neben einem Menschen. Größen wie im Kampf."
   },
   {
     "category": "Bijū & Geister",
     "title": "Bijūdama im Krater",
     "src": "media/figuren/biju-sechs.webp",
-    "caption": "Narutos Sechsschwanzform im Kampf. Aufnahme aus einem echten Kampf beim Einsatz der Bijūdama.",
-    "originals": [
-      {
-        "title": "Bijūdama · Spielaufnahme",
-        "src": "media/figuren/original-bijuudama.webp"
-      },
-      {
-        "title": "Naruto · Sechsschwanzform",
-        "src": "media/figuren/original-naruto-sechsschweif.webp"
-      }
-    ]
+    "caption": "Narutos Sechsschwanzform im Kampf. Aufnahme aus einem echten Kampf beim Einsatz der Bijūdama."
   },
   {
     "category": "Bijū & Geister",
     "title": "Matatabi im Kampf",
     "src": "media/figuren/biju-matatabi.webp",
-    "caption": "Yugitos Vollform im Kapitel-4-Kampf mit Kakuzu und Hidan. Aufnahme aus einem echten Kampf.",
-    "originals": [
-      {
-        "title": "Matatabi · Spielaufnahme",
-        "src": "media/figuren/original-matatabi-kampf.webp"
-      },
-      {
-        "title": "Matatabi · Einzelpose",
-        "src": "media/figuren/original-biju_matatabi.webp"
-      },
-      {
-        "title": "Matatabi · Originalbogen",
-        "src": "media/figuren/original-matatabi-bogen.webp"
-      }
-    ]
+    "caption": "Yugitos Vollform im Kapitel-4-Kampf mit Kakuzu und Hidan. Aufnahme aus einem echten Kampf."
   },
   {
     "category": "Bijū & Geister",
@@ -672,13 +588,13 @@
     "category": "Bijū & Geister",
     "title": "Vertraute Geister",
     "src": "media/figuren/geist-vertrag.webp",
-    "caption": "Die fünf wählbaren Vertragstiere bei Itachi und Kakuzu."
+    "caption": "Die fünf Geister, die du bei Itachi oder Kakuzu wählen kannst, neben einem Menschen. Größen wie im Kampf."
   },
   {
     "category": "Bijū & Geister",
     "title": "Weitere Beschwörungen",
     "src": "media/figuren/geist-gegner.webp",
-    "caption": "Weitere Beschwörungen von Gegnern und anderen Shinobi."
+    "caption": "Riesenschlange, Gamabunta und Katsuyu überragen jeden Menschen, Pakkun reicht ihm kaum bis zum Knie. Größen wie im Kampf."
   },
   {
     "category": "Bijū & Geister",
@@ -744,7 +660,7 @@
     "category": "Feste",
     "title": "Festplatz in Konoha am Abend",
     "src": "media/figuren/fest-konoha-abend.webp",
-    "caption": "Laternen Ã¼ber dem Platz, StÃ¤nde und GÃ¤ste nach Feierabend."
+    "caption": "Laternen über dem Platz, Stände und Gäste nach Feierabend."
   },
   {
     "category": "Feste",
@@ -756,13 +672,13 @@
     "category": "Feste",
     "title": "Laternenfest am Badehaus",
     "src": "media/figuren/fest-onsen-abend.webp",
-    "caption": "Im Land des HeiÃŸwassers feiert man vor dem Badehaus."
+    "caption": "Im Land des Heißwassers feiert man vor dem Badehaus."
   },
   {
     "category": "Feste",
     "title": "Festplatz in Kumogakure",
     "src": "media/figuren/fest-kumo-tag.webp",
-    "caption": "StÃ¤nde hoch in den Bergen, mittags im Land der Blitze."
+    "caption": "Stände hoch in den Bergen, mittags im Land der Blitze."
   },
   {
     "category": "Neuerungen",
@@ -784,86 +700,134 @@
   },
   {
     "category": "Neuerungen",
-    "title": "Neu gezeichnet · Laternengasse",
-    "src": "media/figuren/neu-ort-laternengasse.webp",
-    "caption": "Nasse Gasse im Laternenlicht."
+    "title": "Laternengasse",
+    "caption": "Nasse Gasse in Konoha bei Nacht.",
+    "src": "media/figuren/welt-laternengasse-1208.webp"
   },
   {
     "category": "Neuerungen",
-    "title": "Neu gezeichnet · Badehaus",
-    "src": "media/figuren/neu-ort-onsen.webp",
-    "caption": "Ein Badehaus im Land der Heißwasser."
+    "title": "Heiße Quellen",
+    "caption": "Yugakure, der Platz an den heißen Quellen am Abend.",
+    "src": "media/figuren/welt-heisse-quellen-1208.webp"
   },
   {
     "category": "Neuerungen",
-    "title": "Neu gezeichnet · Schlangenhalle",
-    "src": "media/figuren/neu-ort-schlangenhalle.webp",
-    "caption": "Orochimarus Halle mit violettem Licht."
+    "title": "Schlangenhalle",
+    "caption": "Orochimarus Versteck, die Große Schlangenhalle.",
+    "src": "media/figuren/welt-schlangenhalle-1208.webp"
   },
   {
     "category": "Neuerungen",
-    "title": "Neu gezeichnet · Prüfungshalle",
-    "src": "media/figuren/neu-ort-pruefungshalle.webp",
-    "caption": "Die steinerne Halle der Prüfung."
+    "title": "Prüfungshalle",
+    "caption": "Die steinerne Halle der Prüfung im Wald des Todes.",
+    "src": "media/figuren/welt-pruefungshalle-1208.webp"
   },
   {
     "category": "Neuerungen",
-    "title": "Neu gezeichnet · Akatsuki-Höhle",
-    "src": "media/figuren/neu-ort-akatsuki-hoehle.webp",
-    "caption": "Das Lager der Akatsuki in der großen Höhle."
-  },
-  {
-    "category": "Bauernhöfe",
-    "title": "Bauernhof · Land des Feuers · 1",
-    "caption": "Aktuelle Hofansicht aus dem Spielrenderer; kontrollierte Kameraposition.",
-    "src": "media/figuren/hof-welt-feuer-1.webp"
-  },
-  {
-    "category": "Bauernhöfe",
-    "title": "Bauernhof · Land des Windes · 1 · weitere Ansicht",
-    "caption": "Aktuelle Hofansicht aus dem Spielrenderer; kontrollierte Kameraposition.",
-    "src": "media/figuren/hof-welt-wind-1-andere.webp"
-  },
-  {
-    "category": "Bauernhöfe",
-    "title": "Bauernhof · Land der Erde · 1",
-    "caption": "Aktuelle Hofansicht aus dem Spielrenderer; kontrollierte Kameraposition.",
-    "src": "media/figuren/hof-welt-erde-1.webp"
-  },
-  {
-    "category": "Bauernhöfe",
-    "title": "Bauernhof · Land der Blitze · 1",
-    "caption": "Aktuelle Hofansicht aus dem Spielrenderer; kontrollierte Kameraposition.",
-    "src": "media/figuren/hof-welt-blitz-1.webp"
-  },
-  {
-    "category": "Bauernhöfe",
-    "title": "Bauernhof · Land des Wassers · 1",
-    "caption": "Aktuelle Hofansicht aus dem Spielrenderer; kontrollierte Kameraposition.",
-    "src": "media/figuren/hof-welt-wasser-1.webp"
+    "title": "Akatsuki-Höhle",
+    "caption": "Das Lager der Akatsuki in der großen Höhle.",
+    "src": "media/figuren/welt-akatsuki-hoehle-1208.webp"
   },
   {
     "category": "Kanon-Figuren",
     "title": "Bekannte Shinobi",
     "src": "media/figuren/kanon-auswahl.webp",
-    "caption": "16 ausgewählte Kanonfiguren aus den aktuellen Spielquellen."
+    "caption": "Zwanzig bekannte Gesichter, denen du unterwegs begegnest, im Spielmaßstab."
   },
   {
     "category": "Akatsuki",
     "title": "Die sechs Körper Pains",
     "src": "media/figuren/pain-koerper.webp",
-    "caption": "Aktuelle Weltposen der sechs Körper."
+    "caption": "Tendō, Shuradō, Gakidō, Jigokudō, Ningendō und Chikushōdō im Spielmaßstab."
   },
   {
-    "category": "Dorfleben",
-    "title": "Bewohner der Dörfer",
-    "src": "media/figuren/dorfleben-auswahl.webp",
-    "caption": "Kleine Auswahl von acht aktuell zugeordneten Dorffiguren."
+    "category": "Minispiele",
+    "title": "Untergrund-Ring",
+    "caption": "Faustkampf im Ring: Schlag, Tritt, Deckung und Ausweichen.",
+    "src": "media/figuren/mini-untergrund-1208.webp"
   },
   {
-    "category": "Dorfleben",
-    "title": "Ninjas der Dörfer",
-    "src": "media/figuren/dorfninjas-auswahl.webp",
-    "caption": "Kleine Auswahl von acht aktuell zugeordneten Dorffiguren."
+    "category": "Minispiele",
+    "title": "Sumō auf dem Jahrmarkt",
+    "caption": "Im Ring schieben, kontern, den Gegner hinausdrücken.",
+    "src": "media/figuren/mini-sumo-1208.webp"
+  },
+  {
+    "category": "Minispiele",
+    "title": "Krugwerfen",
+    "caption": "Mit dem Kunai die aufspringenden Krüge treffen.",
+    "src": "media/figuren/mini-krugwerfen-1208.webp"
+  },
+  {
+    "category": "Minispiele",
+    "title": "Armdrücken",
+    "caption": "Druck aufbauen, loslassen und die Hand des Gegners über den Tisch drücken.",
+    "src": "media/figuren/mini-armdruecken-1208.webp"
+  },
+  {
+    "category": "Minispiele",
+    "title": "Wettessen",
+    "caption": "Am Essstand zwischen den Bissen Zeit zum Schlucken lassen.",
+    "src": "media/figuren/mini-wettessen-1208.webp"
+  },
+  {
+    "category": "Minispiele",
+    "title": "Wetttrinken",
+    "caption": "Beim Trinken den Becher rechtzeitig absetzen und Luft holen.",
+    "src": "media/figuren/mini-wetttrinken-1208.webp"
+  },
+  {
+    "category": "Minispiele",
+    "title": "Angeln",
+    "caption": "Etwas zieht: Beim Einholen zwischen Ziehen und Nachgeben wechseln.",
+    "src": "media/figuren/mini-angeln-1208.webp"
+  },
+  {
+    "category": "Minispiele",
+    "title": "Koi-Fisch fangen",
+    "caption": "Mit dem Papierkescher Koi fangen, bevor das Papier reißt.",
+    "src": "media/figuren/mini-koi-1208.webp"
+  },
+  {
+    "category": "Minispiele",
+    "title": "Bon-Tanz",
+    "caption": "Im Takt der Trommel auf dem Festplatz tanzen.",
+    "src": "media/figuren/mini-bontanz-1208.webp"
+  },
+  {
+    "category": "Minispiele",
+    "title": "Feuerwerk",
+    "caption": "Die Raketen zum richtigen Zeitpunkt zünden.",
+    "src": "media/figuren/mini-feuerwerk-1208.webp"
+  },
+  {
+    "category": "Minispiele",
+    "title": "Wunschlaterne",
+    "caption": "Die Laterne an den Ästen vorbei in den Nachthimmel steuern.",
+    "src": "media/figuren/mini-wunschlaterne-1208.webp"
+  },
+  {
+    "category": "Training",
+    "title": "Blattkonzentration",
+    "caption": "Halte das Blatt mit einem gleichmäßigen Chakrafluss an der Stirn.",
+    "src": "media/figuren/training-blatt-1208.webp"
+  },
+  {
+    "category": "Training",
+    "title": "Baumklettern",
+    "caption": "Linker und rechter Fuß wechseln sich beim Aufstieg am Stamm ab.",
+    "src": "media/figuren/training-baum-1208.webp"
+  },
+  {
+    "category": "Training",
+    "title": "Naturumwandlung",
+    "caption": "Am Chakra-Papier: Feuer, Wind, Blitz, Erde und Wasser verlangen jeweils eigenes Geschick.",
+    "src": "media/figuren/training-natur-1208.webp"
+  },
+  {
+    "category": "Training",
+    "title": "Entgiftung",
+    "caption": "Das Gegengift-Zeichen genau nachziehen.",
+    "src": "media/figuren/training-entgiftung-1208.webp"
   }
 ]
