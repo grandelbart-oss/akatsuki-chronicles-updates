@@ -172,6 +172,15 @@ openWelcome();
     }
   } catch (_) {}
 
+  // Count only the actual download links; never intercept navigation.
+  for (const platform of ["apk", "pc"]) {
+    document.querySelector("a#" + platform)?.addEventListener("click", () => {
+      fetch(api + "/api/download-click", {
+        method: "POST", body: platform, keepalive: true
+      }).catch(() => {});
+    });
+  }
+
   const dialog = document.createElement("dialog");
   dialog.id = "nac-hidden-counter";
   const counterStyle = document.createElement("style");
