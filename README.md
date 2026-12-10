@@ -26,7 +26,7 @@ SHA-256 der ZIP: `18700b44d257309d6eb10ec5364e5c64ca84d72388f9b19dd4d5e65670b408
 
 Aktuell ist das kumulative Spielupdate **R20** (336,7 MB, [Versionshinweise](https://github.com/grandelbart-oss/akatsuki-chronicles-updates/releases/tag/nac-android-r16-content-20261127-r20)). Android und PC mit derselben R16-Basis verwenden denselben Patch. Er wird im Hauptmenü mit „Update laden“ geladen; danach das Spiel vollständig schließen und neu starten.
 
-Frühere Basis-Downloads: Android [R12](https://akatsuki-download.smxn-vs-lobby.workers.dev/nac-android-r12-content-20261123/AkatsukiChronicles.apk). Ein GitHub-Konto ist für den Download nicht erforderlich.
+Ein GitHub-Konto ist für den Download nicht erforderlich.
 
 Bei einer Fehlermeldung bitte die Plattform, den Stand aus dem Hauptmenü und den Ablauf im [Bugreport](https://akatsuki-chronicles.de/#bugreport) nennen.
 
